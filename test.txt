@@ -1,0 +1,5 @@
+DELETE http://localhost:4000/api/v1/car-rent/:id
+DELETE http://localhost:4000/api/v1/hotel/:id
+DELETE http://localhost:4000/api/v1/trek/:id
+DELETE http://localhost:4000/api/v1/visa/:id
+
